@@ -37,7 +37,7 @@ pillow==13.0.0
 propcache==0.5.4
 pyopengl==3.1.10
 pyparsing==3.3.3
-pypdf==6.21.4
+pypdf==7.2.0
 python-dateutil==4.0.0
 pyyaml==6.0.3
 reportlab==4.4.9
